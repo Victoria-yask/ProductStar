@@ -1,8 +1,6 @@
 package Block3.practicalWork1.RandomStoryGenerator;
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Random;
+import java.util.*;
 
 public class Story {
 

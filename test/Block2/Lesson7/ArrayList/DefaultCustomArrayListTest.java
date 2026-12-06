@@ -1,5 +1,5 @@
-import Block2.Lesson7.ArrayList.CustomArrayList;
-import Block2.Lesson7.ArrayList.DefaultCustomArrayList;
+package Block2.Lesson7.ArrayList;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import java.util.Iterator;
