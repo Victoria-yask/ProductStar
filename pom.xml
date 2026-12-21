@@ -21,6 +21,23 @@
             <version>5.9.0</version>
             <scope>test</scope>
         </dependency>
+
+        <dependency> <groupId>jakarta.xml.bind</groupId>
+            <artifactId>jakarta.xml.bind-api</artifactId>
+            <version>4.0.2</version> <!-- Или более новая версия -->
+        </dependency> <dependency>
+            <groupId>org.glassfish.jaxb</groupId>
+            <artifactId>jaxb-runtime</artifactId>
+            <version>4.0.5</version> <!-- Исполняемый модуль JAXB -->
+         </dependency>
+
+        <!-- Jackson Databind (основной модуль) -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <version>2.17.1</version>
+        </dependency>
+
     </dependencies>
 
     <build>

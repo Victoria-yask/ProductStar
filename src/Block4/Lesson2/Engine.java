@@ -1,0 +1,25 @@
+package Block4.Lesson2;
+
+import com.sun.xml.txw2.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlRootElement;
+
+import java.io.Serializable;
+
+@XmlRootElement
+public class Engine implements Serializable {
+   private int hp;
+
+    @XmlElement
+    public int getHp() {
+        return hp;
+    }
+
+    public void setHp(int hp) {
+        this.hp = hp;
+    }
+
+    @Override
+    public String toString() {
+        return "hp=" + hp;
+    }
+}
