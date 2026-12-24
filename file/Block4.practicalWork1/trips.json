@@ -1,0 +1,9 @@
+[ {
+  "destination" : "Париж",
+  "duration" : 7,
+  "participant" : "Иван"
+}, {
+  "destination" : "Токио",
+  "duration" : 10,
+  "participant" : "Мария"
+} ]
